@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nusa Bean Supply | Distributor Biji Kopi</title>
+    <meta
+      name="description"
+      content="Distributor biji kopi premium dari petani Indonesia untuk coffee shop, roastery, hotel, restoran, dan pelanggan perorangan."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a href="#home" class="brand" aria-label="Nusa Bean Supply">
+        <span class="brand-mark">NB</span>
+        <span>
+          <strong>Nusa Bean</strong>
+          <small>Supply</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#origin">Origin</a>
+        <a href="#products">Produk</a>
+        <a href="#process">Proses</a>
+        <a href="#order">Pesan</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Nusa Bean Supply">
+        <img src="assets/coffee-supply-hero.png" alt="Petani kopi dan proses distribusi biji kopi premium" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Dari kebun pilihan ke cangkir terbaik</p>
+          <h1>Distributor biji kopi terpercaya untuk bisnis dan penikmat kopi.</h1>
+          <p class="hero-copy">
+            Kami mengambil biji kopi langsung dari petani, melakukan kurasi kualitas, lalu
+            mengirimkan green bean dan roasted bean ke coffee shop, roastery, hotel, restoran,
+            dan pelanggan perorangan.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Lihat katalog</a>
+            <a class="button secondary" href="#order">Hitung kebutuhan</a>
+          </div>
+          <div class="hero-stats" aria-label="Statistik distribusi">
+            <div>
+              <strong>42+</strong>
+              <span>Mitra petani</span>
+            </div>
+            <div>
+              <strong>18</strong>
+              <span>Origin terkurasi</span>
+            </div>
+            <div>
+              <strong>2-4 hari</strong>
+              <span>Pengiriman bisnis</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" id="origin">
+        <div class="section-heading">
+          <p class="eyebrow">Model kemitraan</p>
+          <h2>Pasokan stabil, kualitas jelas, petani tetap mendapat nilai yang layak.</h2>
+        </div>
+        <div class="intro-grid">
+          <article>
+            <span class="icon">01</span>
+            <h3>Direct farm sourcing</h3>
+            <p>Kami bekerja dengan kelompok tani di Aceh, Kerinci, Temanggung, Kintamani, Flores, dan Toraja.</p>
+          </article>
+          <article>
+            <span class="icon">02</span>
+            <h3>Quality control</h3>
+            <p>Setiap lot dicek kadar air, defect, ukuran screen, profil rasa, dan konsistensi roasting sample.</p>
+          </article>
+          <article>
+            <span class="icon">03</span>
+            <h3>Distribusi fleksibel</h3>
+            <p>Pembelian mulai dari 1 kg untuk personal hingga kontrak pasokan rutin untuk coffee shop.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section products-section" id="products">
+        <div class="section-heading compact">
+          <p class="eyebrow">Katalog origin</p>
+          <h2>Pilih biji kopi sesuai kebutuhan menu dan karakter rasa.</h2>
+        </div>
+        <div class="product-toolbar" role="tablist" aria-label="Filter produk">
+          <button class="chip active" type="button" data-filter="all">Semua</button>
+          <button class="chip" type="button" data-filter="espresso">Espresso</button>
+          <button class="chip" type="button" data-filter="filter">Filter</button>
+          <button class="chip" type="button" data-filter="green">Green bean</button>
+        </div>
+        <div class="products" data-products></div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section-heading">
+          <p class="eyebrow">Alur kerja</p>
+          <h2>Dari panen sampai pengiriman, semuanya bisa dilacak.</h2>
+        </div>
+        <div class="timeline">
+          <button class="timeline-item active" type="button" data-step="0">
+            <span>Kurasi kebun</span>
+            <strong>Seleksi petani dan lot panen</strong>
+          </button>
+          <button class="timeline-item" type="button" data-step="1">
+            <span>QC & cupping</span>
+            <strong>Uji fisik dan rasa</strong>
+          </button>
+          <button class="timeline-item" type="button" data-step="2">
+            <span>Roast / pack</span>
+            <strong>Disiapkan sesuai kebutuhan</strong>
+          </button>
+          <button class="timeline-item" type="button" data-step="3">
+            <span>Distribusi</span>
+            <strong>Dikirim ke alamat bisnis</strong>
+          </button>
+        </div>
+        <div class="process-panel" data-process-panel></div>
+      </section>
+
+      <section class="section order" id="order">
+        <div class="order-copy">
+          <p class="eyebrow">Rencanakan pasokan</p>
+          <h2>Estimasi cepat untuk stok mingguan coffee shop.</h2>
+          <p>
+            Geser jumlah cup per hari dan target hari stok. Kalkulator akan memberi gambaran
+            kebutuhan biji kopi agar operasional lebih tenang.
+          </p>
+        </div>
+        <div class="calculator" aria-label="Kalkulator kebutuhan biji kopi">
+          <label>
+            Cup per hari
+            <input type="range" min="20" max="500" value="120" step="10" data-cups />
+            <output data-cups-output>120 cup</output>
+          </label>
+          <label>
+            Hari stok
+            <input type="range" min="3" max="30" value="7" step="1" data-days />
+            <output data-days-output>7 hari</output>
+          </label>
+          <div class="estimate">
+            <span>Estimasi kebutuhan</span>
+            <strong data-estimate>14.7 kg</strong>
+            <small>berdasarkan 17.5 gram kopi per cup</small>
+          </div>
+          <a class="button primary full" href="https://wa.me/6281234567890?text=Halo%20Nusa%20Bean%2C%20saya%20ingin%20konsultasi%20pasokan%20kopi.">Konsultasi via WhatsApp</a>
+        </div>
+      </section>
+
+      <section class="section contact">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Untuk pembelian rutin</p>
+            <h2>Minta sample roast, daftar harga, atau skema pasokan bulanan.</h2>
+          </div>
+          <form class="lead-form" data-lead-form>
+            <input type="text" name="name" placeholder="Nama / bisnis" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <select name="need" required>
+              <option value="">Kebutuhan</option>
+              <option>Coffee shop</option>
+              <option>Roastery</option>
+              <option>Hotel / restoran</option>
+              <option>Perorangan</option>
+            </select>
+            <button class="button primary" type="submit">Kirim permintaan</button>
+            <p class="form-note" data-form-note></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Nusa Bean Supply</span>
+      <span>Green bean, roasted bean, private label, dan kontrak pasokan.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
